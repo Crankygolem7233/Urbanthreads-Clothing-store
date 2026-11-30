@@ -464,7 +464,7 @@ function escape_html($value) {
                 <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=85" alt="Classic black hoodie">
                 <div class="product-info">
                     <div class="product-category">Outerwear</div>
-                    <h3>Classic Black Hoodie</h3>
+                    <h3>Classic Hoodie</h3>
                     <div class="product-bottom"><span class="price">₹1,299</span><span class="product-id">ID: 101</span></div>
                 </div>
             </article>
