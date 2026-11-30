@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>All About Dogs</title>
+
+</head>
+
+<body bgcolor= "#FFF8F0">
+
+    <header>
+        <center>
+            <h1>🐾 ALL ABOUT DOGS 🐾</h1>
+            <p><em>Man's Best Friend</em></p>
+
+        </center>
+    </header>
+
+            <center>
+                <h2>🐶 About Dogs</h2>
+
+                <img src="https://images.unsplash.com/photo-1552053831-71594a27632d"
+                     alt="A happy dog"
+                     height = "200" width="100">
+            </center>
+
+            <p>
+                Dogs are one of the most popular pets in the world. They are known
+                for being <strong>loyal, friendly and intelligent</strong>.
+                Dogs have lived alongside humans for thousands of years and have
+                become an important part of many families.
+            </p>
+
+            <p>
+                There are many different types of dogs. They can be small or large,
+                energetic or calm, and each breed has its own personality and
+                characteristics.
+            </p>
+
+
+        <hr>
+
+            <center>
+                <h2>⭐ Interesting Dog Facts</h2>
+            </center>
+
+            <ul>
+                <li>Dogs have an excellent sense of smell.</li>
+                <li>Dogs can learn many commands and tricks.</li>
+                <li>They communicate using sounds and body language.</li>
+                <li>Dogs need regular exercise and playtime.</li>
+                <li>Many dogs form strong bonds with their owners.</li>
+            </ul>
+
+
+       
+        
+
+           <hr>
+            
+
+
+
+
+
+           <center>
+                <h2>🐕 Popular Dog Breeds</h2>
+                <p>Every breed has its own special qualities!</p>
+            </center>
+            <table>
+
+                <tr bgcolor="#F4D6A7">
+                    <th  colspan="2">
+                        <h3>Labrador Retriever</h3>
+                    </th>
+                </tr>
+
+                <tr>
+                    <td width="40%">
+                        <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16"
+                             alt="Labrador dog"
+                             width="250">
+                    </td>
+
+                    <td>
+                        <p>
+                            Labradors are friendly, energetic and intelligent dogs.
+                            They are often considered excellent family pets.
+                        </p>
+
+                        <strong>Personality:</strong> Friendly and playful<br>
+                        <strong>Energy:</strong> High<br>
+                        <strong>Good for families:</strong> Yes
+                    </td>
+                </tr>
+
+            </table>
+
+            <br>
+
+            <table >
+
+                <tr bgcolor="#F4D6A7">
+                    <th colspan="2">
+                        <h3>Golden Retriever</h3>
+                    </th>
+                </tr>
+
+                <tr>
+                    <td width="40%">
+                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d"
+                             alt="Golden Retriever"
+                             width="250">
+                    </td>
+
+                    <td>
+                        <p>
+                            Golden Retrievers are well known for their friendly
+                            nature and intelligence. They are active dogs that
+                            enjoy spending time with people.
+                        </p>
+
+                        <strong>Personality:</strong> Friendly and gentle<br>
+                        <strong>Energy:</strong> High<br>
+                        <strong>Good for families:</strong> Yes
+                    </td>
+                </tr>
+
+            </table>
+
+            <br>
+
+
+            <table>
+
+                <tr bgcolor="#F4D6A7">
+                    <th colspan="2">
+                        <h3>Beagle (my dog)</h3>
+                    </th>
+                </tr>
+
+                <tr>
+                    <td width="40%">
+                        <img src="https://i.pinimg.com/474x/ea/f6/3f/eaf63f2ae0c32c9a687ee5c24208955a.jpg"
+                             alt="BEAGLES"
+                             width="250">
+                    </td>
+
+                    <td>
+                        <p>
+                            Beagles are intelligent and playful dogs.
+                            They are commonly suited for living in apartment
+                            and are also popular family companions.
+                        </p>
+
+                        <strong>Personality:</strong> Intelligent and playful<br>
+                        <strong>Energy:</strong> High<br>
+                        <strong>Good for families:</strong> Yes
+                    </td>
+                </tr>
+
+            </table>
+
+
+        <hr>
+
+
+            <center>
+                <h2>❤️ Taking Care of a Dog</h2>
+            </center>
+
+            <p>
+                Taking care of a dog is a responsibility. Dogs need love,
+                attention and proper care throughout their lives.
+            </p>
+
+            <ol>
+                <li>Give your dog healthy food and fresh water.</li>
+                <li>Make sure your dog gets regular exercise.</li>
+                <li>Keep your dog clean and groomed.</li>
+                <li>Take your dog for regular veterinary check-ups.</li>
+                <li>Spend time playing and interacting with your dog.</li>
+            </ol>
+
+                <center>
+                <h2>Tell Us About Your Favourite Dog</h2>
+
+                <p>
+                    Do you have a dog or a favourite breed?
+                    <br>
+                    Fill out the form below!
+                </p>
+            </center>
+            
+            
+
+            <hr>
+
+            
+
+
+            <form>
+
+                <fieldset>
+
+                    <legend><strong>Your Details</strong></legend>
+
+                    <label>Name:</label>
+                    <input type="text">
+
+                    <br><br>
+
+                    <label>Email:</label>
+                    <input type="email">
+
+                    <br><br>
+
+                    <label>Favourite Breed:</label>
+
+                    <select>
+                        <option>Labrador</option>
+                        <option>Golden Retriever</option>
+                        <option>German Shepherd</option>
+                        <option>Beagle</option>
+                        <option>Other</option>
+                    </select>
+
+                    <br>
+
+                    <label>Do you have a dog?</label>
+
+                    <br>
+
+                    <input type="radio" id = "Yes" name = "ans" value = "Yes">
+                    <label for ="Yes">Yes</label>
+                    <input type="radio" id = "No" name = "ans" value = "No">
+                    <label for ="No">No</label>
+
+                    <br><br>
+
+                    <label>What do you like about dogs?</label>
+
+                    <br>
+
+                    <textarea rows="5" cols="40"></textarea>
+
+                    <br><br>
+
+                    <input type="checkbox">
+                    I would like to learn more about dogs.
+
+                    <br><br>
+
+                    <button type="submit">Submit</button>
+
+                </fieldset>
+
+            </form>
+
+
+
+    <hr>
+
+    <footer>
+
+        <center>
+            <p>
+                <strong>🐾 All About Dogs🐾</strong>
+            </p>
+
+            <p>
+                Made with &hearts; for dog lovers
+            </p>
+       </center>
+
+    </footer>
+
+</body>
+
+</html>
